@@ -23,3 +23,15 @@ On Microsoft Windows, it also requires the installation of Google Chrome web bro
 Follow the instructions on the linked page for the manual installation option
 
 # 4. [Full Installer instructions](4.-Installer-Instructions)
+
+# 5. How to get started
+
+The tool has installed a number of packages: html pages, python scripts and Jupyter Notebooks.
+This section will provide you an overview on where to go next now that all packages have been installed.
+
+## 5.1 From the packaged installer
+
+In the Windows Start menu, navigate to the `Trust Platform` menu section and click on `Start Here`. it will open a web browser window describing the next steps to start prototyping with the Trust Platform devices. The tool is meant to provide a clear flow to:
+1. Select the right device for your application needs
+2. Prototype the target use case on actual hardware (through the usage of Jupyter Notebooks and the CryptoAuth Trust Platform development board)
+3. Establish the necessary Secret Exchange packet to allow moving from prototyping to secure volume production through Microchip provisioning services.
