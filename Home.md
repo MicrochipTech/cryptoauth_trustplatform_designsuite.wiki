@@ -8,17 +8,17 @@ This platform includes Hardware protyping tools along with a unique design suite
 
 This wiki will guide you through the steps of installing the necessary software packages to get started as quickly as possible
 
-# Installation Instructions
+# 1. Installation Instructions
 
 There are two valid installation processes. In both cases, you will end up with the same packages and capabilities. The manual process is giving advanced users a more in depth control on how / where individual packages are installed while the full installer method is intended to users that do not want to get involved with the details.
 
-## 1. Software pre-requisites
+# 2. Software pre-requisites
 
 Trust Platform Design Suite requires an intel 64 bit platform running either Windows 10 (or newer) or Mac OS X Mojave or newer.
 
 On Microsoft Windows, it also requires the installation of Google Chrome web browser. Internet Explorer and Edge are known to be not supported. On Mac OS X, Apple Safari or Google Chrome are both supported web browser options.
 
-## [2. Manual installation steps]()
+# 3. [Manual installation steps](3.-Manual-Installation-Instructions)
 
 Follow the instructions on the linked page for the manual installation option
 
