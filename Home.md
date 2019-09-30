@@ -12,4 +12,6 @@ This wiki will guide you through the steps of installing the necessary software 
 
 There are two valid installation processes. In both cases, you will end up with the same packages and capabilities. The manual process is giving advanced users a more in depth control on how / where individual packages are installed while the full installer method is intended to users that do not want to get involved with the details.
 
-## Manual installation steps
+## [Software pre-requisites](https://github.com/MicrochipTech/cryptoauth_trustplatform_designsuite/wiki/Pre-Requisites)
+
+## [Manual installation steps]
