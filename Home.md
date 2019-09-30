@@ -14,4 +14,4 @@ There are two valid installation processes. In both cases, you will end up with 
 
 ## [Software pre-requisites](https://github.com/MicrochipTech/cryptoauth_trustplatform_designsuite/wiki/Pre-Requisites)
 
-## [Manual installation steps]
+## [Manual installation steps]()
