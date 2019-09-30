@@ -20,11 +20,13 @@ On Microsoft Windows, it also requires the installation of Google Chrome web bro
 
 In addition, in order to proceed with the individual prototyping capabilities of the tool, you will need to install one of the Microchip Itegrated Design Environment:
 
-1. [MPLAB X IDE] (https://www.microchip.com/mplab/mplab-x-ide)
-including the [ARM tool chain] (https://www.microchip.com/mplab/avr-support/avr-and-arm-toolchains-c-compilers)
+1. [MPLAB X IDE](https://www.microchip.com/mplab/mplab-x-ide)
 
-2. [Atmel Studio 7] (https://www.microchip.com/mplab/avr-support/atmel-studio-7)
-This IDE already integrates the ARM tool chain and it does not require it to be downloaded separately.
+Also install the [ARM tool chain](https://www.microchip.com/mplab/avr-support/avr-and-arm-toolchains-c-compilers)
+
+2. [Atmel Studio 7](https://www.microchip.com/mplab/avr-support/atmel-studio-7)
+
+Atmel Studio 7 IDE already integrates the ARM tool chain. It does not require to download it separately.
 
 # 3. [Manual installation steps](3.-Manual-Installation-Instructions)
 
