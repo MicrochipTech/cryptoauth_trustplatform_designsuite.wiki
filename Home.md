@@ -22,4 +22,4 @@ On Microsoft Windows, it also requires the installation of Google Chrome web bro
 
 Follow the instructions on the linked page for the manual installation option
 
-## [Full Installer instructions]()
+## [Full Installer instructions](4.-Installer-Instructions)
